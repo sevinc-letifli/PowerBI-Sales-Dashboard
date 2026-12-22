@@ -35,7 +35,8 @@ Dashboard aşağıdakı biznes suallarına cavab vermək üçün hazırlanmışd
 - Map Tooltip
 - Dynamic KPI kartları
 
-istifadə edilmişdir.
+istifadə edilmişdir. 
+**FactSalesTarget** cədvəli modelə import edilib, lakin digər cədvəllərlə relationship qurulmayıb və dashboard hesablamalarında istifadə olunmayıb.
 
 ---
 
