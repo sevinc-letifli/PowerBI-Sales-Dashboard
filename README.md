@@ -16,8 +16,6 @@ Məlumat modelinin etibarlılığını təmin etmək üçün:
 - Referential Integrity **Left Anti Join** vasitəsilə təsdiqlənmişdir.
 - Relationship-lər **One-to-Many**, **Single Direction** və **Active** şəkildə qurulmuşdur.
 
-**FactSalesTarget** cədvəli isə digər cədvəllərlə etibarlı relationship qurmaq mümkün olmadığından modelə daxil edilməmişdir.
-
 ---
 
 ## Dashboard vizualları
@@ -35,7 +33,6 @@ Dashboard aşağıdakı biznes suallarına cavab vermək üçün hazırlanmışd
 
 - Bookmark funksiyası
 - Map Tooltip
-- Drillthrough
 - Dynamic KPI kartları
 
 istifadə edilmişdir.
@@ -65,6 +62,7 @@ Dashboard-da aşağıdakı əsas KPI-lar hazırlanmışdır:
 - Sales Growth %
 
 Əvvəlki ilin satış göstəricilərinin hesablanması üçün **Time Intelligence** funksiyalarından istifadə olunmuş və **DimDate2** cədvəli **Mark as Date Table** kimi təyin edilmişdir.
+> **Qeyd:** İllik müqayisə üçün Year slicer-də bir il seçilməlidir (məsələn, 2024: artım təxminən 1,39%). Bütün illər seçildikdə Sales Growth % illik artım kimi şərh edilməməlidir.
 
 ---
 
@@ -126,3 +124,10 @@ Dashboard hazırlanarkən aşağıdakı prinsiplərə əməl edilmişdir:
 - Power BI Bookmarks
 - Tooltip Pages
 - Interactive Slicers
+
+## Əsas nəticələr
+
+- İllik satışlar sabitdir: ən yüksək 2019 (10,19M), ən aşağı 2023 (10,02M).
+- Satışda lider Clothing (14,4M), mənfəətdə isə Accessories (5,1M) kateqoriyasıdır.
+- Satışlar 4 kanal arasında demək olar bərabər bölünüb (hər biri ~25%).
+- Ən yüksək nəticəli 5 əməkdaşın hər biri 2,8M-dən çox satış edib.
