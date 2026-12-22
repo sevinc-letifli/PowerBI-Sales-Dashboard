@@ -132,3 +132,6 @@ Dashboard hazırlanarkən aşağıdakı prinsiplərə əməl edilmişdir:
 - Satışda lider Clothing (14,4M), mənfəətdə isə Accessories (5,1M) kateqoriyasıdır.
 - Satışlar 4 kanal arasında demək olar bərabər bölünüb (hər biri ~25%).
 - Ən yüksək nəticəli 5 əməkdaşın hər biri 2,8M-dən çox satış edib.
+
+### Sales Analysis
+![Sales Analysis](screenshots/dashboard-sales-analysis.png)
